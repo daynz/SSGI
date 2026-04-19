@@ -1,0 +1,77 @@
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# MemoryCaptures 可以生成大量文件
+[Mm]emory[Cc]aptures/
+
+# 自动生成的文件
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.meta
+
+# Unity 智能提示文件
+Unity.Editor.*/
+Unity.Iterative.*/
+
+# 包缓存
+[Pp]ackages/[Bb]uild/
+[Pp]ackages/[Ll]ibrary/
+packages.lock.json
+
+# 编辑器备份文件
+*.bak
+
+# ======================================
+# 额外补充：社区通用最佳实践
+# ======================================
+
+# OS 系统文件
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE 配置（Rider / VS / VS Code）
+.idea/
+.vscode/
+*.code-workspace
+.vs/
+
+# 日志、崩溃报告
+*.log
+CrashReport/
+
+# 本地构建输出
+/[Bb]in/
+/[Mm]onoDevelopProperties.xml
+
+# 测试覆盖率、分析文件
+/[Cc]overage/
+/[Aa]nalytics/
+/[Pp]rofiling/
+
+/Assets/Adaptive Performance/
+/Assets/Arts/
+/Assets/Docs/
+/Assets/MF.SSGI/
+/Assets/TextMesh Pro/

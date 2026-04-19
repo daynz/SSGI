@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edf89b8a7ff14dddbbcfaf4b49fea67c, type: 3}
+  m_Name: SSGI Advanced settings
+  m_EditorClassIdentifier: 
+  scanDepthThresholdFactor: 10
+  ssgiSamplesReduction: 0.25
+  search2DRange: 0.5
+  search2DNoise: 0.5
+  searchEdgeVignette: 0.1
+  camCutoffNear: 0.25
+  camCutoffFar: 0.75
+  multiFrameApplyMultiSample: 1
+  multiFrameDistanceThreshold: 0.1
+  multiFrameShadowCompensate: 2
+  useSsgiObjectOverrides: 1
+  expandObjectsRangeFactorMin: 0.01
+  expandObjectsRangeFactorMax: 0.025
+  denoiseNormalDotMin: 0.5
+  denoiseNormalDotMax: 1
+  denoiseDepthDiffTheshold: 0.15
+  denoiseShadowNormalContribution: 0.15
+  denoiseColorNormalContribution: 0.1
+  multiSampleNormalsDistance: 2
+  defaultClipDepthBias: 0.01
+  debugAAEdgeDetect: 0
+  aaEdgeDetectDepthThreshold: 0.15
+  aaEdgeDetectDotThreshold: 0.5
+  aaNormalMapMatchThreshold: 0.85
+  finalCompositeAARange: 2

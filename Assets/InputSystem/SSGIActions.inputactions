@@ -1,0 +1,72 @@
+{
+    "version": 1,
+    "name": "SSGIActions",
+    "maps": [
+        {
+            "name": "SSGIControl",
+            "id": "795ae9da-8d86-447c-9dff-00229c7546c1",
+            "actions": [
+                {
+                    "name": "Switch",
+                    "type": "Button",
+                    "id": "491fa246-8776-44d7-96bc-37a8a5b42f83",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "Snapshot",
+                    "type": "Button",
+                    "id": "a9df4d1b-0eb2-44d8-81df-e60404402364",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "8a9f4eba-cd2a-4073-8e9c-909fec63aee0",
+                    "path": "<Keyboard>/enter",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";PCControlScheme",
+                    "action": "Switch",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "a6bc4f57-d790-48f4-877a-403324c4367e",
+                    "path": "<Keyboard>/tab",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";PCControlScheme",
+                    "action": "Snapshot",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": [
+        {
+            "name": "PCControlScheme",
+            "bindingGroup": "PCControlScheme",
+            "devices": [
+                {
+                    "devicePath": "<Keyboard>",
+                    "isOptional": false,
+                    "isOR": false
+                },
+                {
+                    "devicePath": "<Mouse>",
+                    "isOptional": false,
+                    "isOR": false
+                }
+            ]
+        }
+    ]
+}

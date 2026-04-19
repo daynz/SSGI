@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/MF.SSGI/ExampleScene/MFSSGI - Showcase scene.unity
+    guid: 4a2a482c87ba1d844b6803c4df317fa1
+  - enabled: 0
+    path: Assets/Scenes/SampleScene.unity
+    guid: 99c9720ab356a0642a771bea13969a05
+  m_configObjects:
+    com.unity.adaptiveperformance.loader_settings: {fileID: 11400000, guid: b43e2ce98bc12cb42a4462d4f30bfc60,
+      type: 2}
+    com.unity.adaptiveperformance.simulator.provider_settings: {fileID: 11400000,
+      guid: 8668a8192871c564da41a565bd3626b3, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: b68a3c8c9100d6449b840ef7f366335e,
+      type: 3}
